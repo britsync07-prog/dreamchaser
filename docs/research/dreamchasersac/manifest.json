@@ -1,0 +1,491 @@
+{
+  "origin": "https://dreamchasersac.com",
+  "pages": {
+    "/": {
+      "url": "https://dreamchasersac.com/",
+      "key": "home",
+      "title": "Home - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 5423
+        },
+        "mobile": {
+          "w": 395,
+          "h": 6289
+        }
+      },
+      "images": 19,
+      "sections": 28,
+      "headings": 12,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "swiper-icons",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/about/": {
+      "url": "https://dreamchasersac.com/about/",
+      "key": "about",
+      "title": "About - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 2511
+        },
+        "mobile": {
+          "w": 390,
+          "h": 4632
+        }
+      },
+      "images": 17,
+      "sections": 6,
+      "headings": 2,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/ressources/": {
+      "url": "https://dreamchasersac.com/ressources/",
+      "key": "ressources",
+      "title": "Resources - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 3059
+        },
+        "mobile": {
+          "w": 390,
+          "h": 4343
+        }
+      },
+      "images": 12,
+      "sections": 11,
+      "headings": 10,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/ressources/online-courses/": {
+      "url": "https://dreamchasersac.com/ressources/online-courses/",
+      "key": "ressources-online-courses",
+      "title": "Online Courses - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 3217
+        },
+        "mobile": {
+          "w": 390,
+          "h": 5300
+        }
+      },
+      "images": 11,
+      "sections": 26,
+      "headings": 27,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/coaching/": {
+      "url": "https://dreamchasersac.com/coaching/",
+      "key": "coaching",
+      "title": "Personal Transformation - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 4632
+        },
+        "mobile": {
+          "w": 390,
+          "h": 6998
+        }
+      },
+      "images": 17,
+      "sections": 18,
+      "headings": 12,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/training/": {
+      "url": "https://dreamchasersac.com/training/",
+      "key": "training",
+      "title": "Leadership Training - TRESASURE Program - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 3744
+        },
+        "mobile": {
+          "w": 390,
+          "h": 3322
+        }
+      },
+      "images": 10,
+      "sections": 8,
+      "headings": 2,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/dream-chasers/": {
+      "url": "https://dreamchasersac.com/dream-chasers/",
+      "key": "dream-chasers",
+      "title": "Dream Chasers - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 3915
+        },
+        "mobile": {
+          "w": 390,
+          "h": 6734
+        }
+      },
+      "images": 33,
+      "sections": 48,
+      "headings": 41,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons",
+        "sricons"
+      ],
+      "httpOk": true
+    },
+    "/keys-to-unlock-your-destiny/": {
+      "url": "https://dreamchasersac.com/keys-to-unlock-your-destiny/",
+      "key": "keys-to-unlock-your-destiny",
+      "title": "Keys To Unlock Your Destiny - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 2611
+        },
+        "mobile": {
+          "w": 390,
+          "h": 3155
+        }
+      },
+      "images": 12,
+      "sections": 11,
+      "headings": 3,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/shop-page/": {
+      "url": "https://dreamchasersac.com/shop-page/",
+      "key": "shop-page",
+      "title": "Shop-page - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 1569
+        },
+        "mobile": {
+          "w": 390,
+          "h": 5618
+        }
+      },
+      "images": 17,
+      "sections": 6,
+      "headings": 9,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/media/": {
+      "url": "https://dreamchasersac.com/media/",
+      "key": "media",
+      "title": "Media - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 2331
+        },
+        "mobile": {
+          "w": 390,
+          "h": 2040
+        }
+      },
+      "images": 11,
+      "sections": 7,
+      "headings": 4,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons",
+        "sricons"
+      ],
+      "httpOk": true
+    },
+    "/speaking/": {
+      "url": "https://dreamchasersac.com/speaking/",
+      "key": "speaking",
+      "title": "Speaking - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 1549
+        },
+        "mobile": {
+          "w": 390,
+          "h": 844
+        }
+      },
+      "images": 11,
+      "sections": 7,
+      "headings": 1,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/contact/": {
+      "url": "https://dreamchasersac.com/contact/",
+      "key": "contact",
+      "title": "Contact - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 1143
+        },
+        "mobile": {
+          "w": 390,
+          "h": 1566
+        }
+      },
+      "images": 10,
+      "sections": 8,
+      "headings": 1,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons",
+        "forminator-icons-font"
+      ],
+      "httpOk": true
+    },
+    "/personal-professional-development/": {
+      "url": "https://dreamchasersac.com/personal-professional-development/",
+      "key": "personal-professional-development",
+      "title": "Personal Professional Development - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 900
+        },
+        "mobile": {
+          "w": 390,
+          "h": 844
+        }
+      },
+      "images": 9,
+      "sections": 5,
+      "headings": 1,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/free-webinar/": {
+      "url": "https://dreamchasersac.com/free-webinar/",
+      "key": "free-webinar",
+      "title": "Free Webinar - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 3415
+        },
+        "mobile": {
+          "w": 390,
+          "h": 3220
+        }
+      },
+      "images": 4,
+      "sections": 6,
+      "headings": 4,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    },
+    "/start-your-journey/": {
+      "url": "https://dreamchasersac.com/start-your-journey/",
+      "key": "start-your-journey",
+      "title": "Start your journey - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 4837
+        },
+        "mobile": {
+          "w": 390,
+          "h": 6468
+        }
+      },
+      "images": 5,
+      "sections": 17,
+      "headings": 20,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "swiper-icons",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons",
+        "\"Huge Icons\""
+      ],
+      "httpOk": true
+    },
+    "/impressum/": {
+      "url": "https://dreamchasersac.com/impressum/",
+      "key": "impressum",
+      "title": "Imprint - Dream Chasers",
+      "sizes": {
+        "desktop": {
+          "w": 1440,
+          "h": 2935
+        },
+        "mobile": {
+          "w": 390,
+          "h": 4775
+        }
+      },
+      "images": 11,
+      "sections": 5,
+      "headings": 1,
+      "fonts": [
+        "tutor",
+        "star",
+        "WooCommerce",
+        "\"Font Awesome 5 Brands\"",
+        "\"Font Awesome 5 Free\"",
+        "\"Happy Icons\"",
+        "FontAwesome",
+        "dearflip",
+        "eicons"
+      ],
+      "httpOk": true
+    }
+  }
+}
