@@ -1,0 +1,1529 @@
+{
+  "url": "https://dreamchasersac.com/start-your-journey/",
+  "title": "Start your journey - Dream Chasers",
+  "meta": {
+    "description": null,
+    "generator": "Elementor 3.33.6; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+    "viewport": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+  },
+  "bodyCss": {
+    "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "26.4px",
+    "letterSpacing": "normal",
+    "textTransform": "none",
+    "color": "rgb(51, 65, 85)",
+    "backgroundColor": "rgb(0, 0, 0)",
+    "padding": "0px",
+    "margin": "0px",
+    "maxWidth": "none",
+    "display": "block",
+    "gap": "normal",
+    "borderRadius": "0px"
+  },
+  "docWidth": 1440,
+  "bodyHeight": 4837,
+  "fonts": [
+    {
+      "family": "tutor",
+      "src": "url(\"../fonts/tutor.woff\") format(\"woff\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "tutor",
+      "src": "url(\"../fonts/tutor-v2.woff\") format(\"woff\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "star",
+      "src": "url(\"../../../../../../../plugins/woocommerce/assets/fonts/star.woff\") format(\"woff\"), url(\"../../../../../../../plugins/woocommerce/assets/fonts/star.ttf\") format(\"truetype\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "WooCommerce",
+      "src": "url(\"../../../../../../../plugins/woocommerce/assets/fonts/WooCommerce.woff\") format(\"woff\"), url(\"../../../../../../../plugins/woocommerce/assets/fonts/WooCommerce.ttf\") format(\"truetype\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "\"Font Awesome 5 Brands\"",
+      "src": "url(\"../webfonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"../webfonts/fa-brands-400.woff\") format(\"woff\"), url(\"../webfonts/fa-brands-400.ttf\") format(\"truetype\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "\"Font Awesome 5 Free\"",
+      "src": "url(\"../webfonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"../webfonts/fa-regular-400.woff\") format(\"woff\"), url(\"../webfonts/fa-regular-400.ttf\") format(\"truetype\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "\"Font Awesome 5 Free\"",
+      "src": "url(\"../webfonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"../webfonts/fa-solid-900.woff\") format(\"woff\"), url(\"../webfonts/fa-solid-900.ttf\") format(\"truetype\")",
+      "weight": "900",
+      "style": "normal"
+    },
+    {
+      "family": "swiper-icons",
+      "src": "url(\"data:application/font-woff;charset=utf-8;base64, d09GRgABAAAAAAZgABAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAGRAAAABoAAAAci6qHkUdERUYAAAWgAAAAIwAAACQAYABXR1BPUwAABhQAAAAuAAAANuAY7+xHU1VCAAAFxAAAAFAAAABm2fPczU9TLzIAAAHcAAAASgAAAGBP9V5RY21hcAAAAkQAAACIAAABYt6F0cBjdnQgAAACzAAAAAQAAAAEABEBRGdhc3AAAAWYAAAACAAAAAj//wADZ2x5ZgAAAywAAADMAAAD2MHtryVoZWFkAAABbAAAADAAAAA2E2+eoWhoZWEAAAGcAAAAHwAAACQC9gDzaG10eAAAAigAAAAZAAAArgJkABFsb2NhAAAC0AAAAFoAAABaFQAUGG1heHAAAAG8AAAAHwAAACAAcABAbmFtZQAAA/gAAAE5AAACXvFdBwlwb3N0AAAFNAAAAGIAAACE5s74hXjaY2BkYGAAYpf5Hu/j+W2+MnAzMYDAzaX6QjD6/4//Bxj5GA8AuRwMYGkAPywL13jaY2BkYGA88P8Agx4j+/8fQDYfA1AEBWgDAIB2BOoAeNpjYGRgYNBh4GdgYgABEMnIABJzYNADCQAACWgAsQB42mNgYfzCOIGBlYGB0YcxjYGBwR1Kf2WQZGhhYGBiYGVmgAFGBiQQkOaawtDAoMBQxXjg/wEGPcYDDA4wNUA2CCgwsAAAO4EL6gAAeNpj2M0gyAACqxgGNWBkZ2D4/wMA+xkDdgAAAHjaY2BgYGaAYBkGRgYQiAHyGMF8FgYHIM3DwMHABGQrMOgyWDLEM1T9/w8UBfEMgLzE////P/5//f/V/xv+r4eaAAeMbAxwIUYmIMHEgKYAYjUcsDAwsLKxc3BycfPw8jEQA/gZBASFhEVExcQlJKWkZWTl5BUUlZRVVNXUNTQZBgMAAMR+E+gAEQFEAAAAKgAqACoANAA+AEgAUgBcAGYAcAB6AIQAjgCYAKIArAC2AMAAygDUAN4A6ADyAPwBBgEQARoBJAEuATgBQgFMAVYBYAFqAXQBfgGIAZIBnAGmAbIBzgHsAAB42u2NMQ6CUAyGW568x9AneYYgm4MJbhKFaExIOAVX8ApewSt4Bic4AfeAid3VOBixDxfPYEza5O+Xfi04YADggiUIULCuEJK8VhO4bSvpdnktHI5QCYtdi2sl8ZnXaHlqUrNKzdKcT8cjlq+rwZSvIVczNiezsfnP/uznmfPFBNODM2K7MTQ45YEAZqGP81AmGGcF3iPqOop0r1SPTaTbVkfUe4HXj97wYE+yNwWYxwWu4v1ugWHgo3S1XdZEVqWM7ET0cfnLGxWfkgR42o2PvWrDMBSFj/IHLaF0zKjRgdiVMwScNRAoWUoH78Y2icB/yIY09An6AH2Bdu/UB+yxopYshQiEvnvu0dURgDt8QeC8PDw7Fpji3fEA4z/PEJ6YOB5hKh4dj3EvXhxPqH/SKUY3rJ7srZ4FZnh1PMAtPhwP6fl2PMJMPDgeQ4rY8YT6Gzao0eAEA409DuggmTnFnOcSCiEiLMgxCiTI6Cq5DZUd3Qmp10vO0LaLTd2cjN4fOumlc7lUYbSQcZFkutRG7g6JKZKy0RmdLY680CDnEJ+UMkpFFe1RN7nxdVpXrC4aTtnaurOnYercZg2YVmLN/d/gczfEimrE/fs/bOuq29Zmn8tloORaXgZgGa78yO9/cnXm2BpaGvq25Dv9S4E9+5SIc9PqupJKhYFSSl47+Qcr1mYNAAAAeNptw0cKwkAAAMDZJA8Q7OUJvkLsPfZ6zFVERPy8qHh2YER+3i/BP83vIBLLySsoKimrqKqpa2hp6+jq6RsYGhmbmJqZSy0sraxtbO3sHRydnEMU4uR6yx7JJXveP7WrDycAAAAAAAH//wACeNpjYGRgYOABYhkgZgJCZgZNBkYGLQZtIJsFLMYAAAw3ALgAeNolizEKgDAQBCchRbC2sFER0YD6qVQiBCv/H9ezGI6Z5XBAw8CBK/m5iQQVauVbXLnOrMZv2oLdKFa8Pjuru2hJzGabmOSLzNMzvutpB3N42mNgZGBg4GKQYzBhYMxJLMlj4GBgAYow/P/PAJJhLM6sSoWKfWCAAwDAjgbRAAB42mNgYGBkAIIbCZo5IPrmUn0hGA0AO8EFTQAA\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "\"Happy Icons\"",
+      "src": "url(\"happy-icons.woff2\") format(\"woff2\"), url(\"happy-icons.woff\") format(\"woff\")",
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "family": "FontAwesome",
+      "src": "url(\"../fonts/fontawesome-webfont.woff2?v=4.7.0\") format(\"woff2\"), url(\"../fonts/fontawesome-webfont.woff?v=4.7.0\") format(\"woff\"), url(\"../fonts/fontawesome-webfont.ttf?v=4.7.0\") format(\"truetype\")",
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "family": "dearflip",
+      "src": "url(\"data:application/x-font-ttf;charset=utf-8;base64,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\") format(\"truetype\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "eicons",
+      "src": "url(\"../fonts/eicons.woff2?5.44.0\") format(\"woff2\"), url(\"../fonts/eicons.woff?5.44.0\") format(\"woff\"), url(\"../fonts/eicons.ttf?5.44.0\") format(\"truetype\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "\"Font Awesome 5 Brands\"",
+      "src": "url(\"../webfonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"../webfonts/fa-brands-400.woff\") format(\"woff\"), url(\"../webfonts/fa-brands-400.ttf\") format(\"truetype\")",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "\"Font Awesome 5 Free\"",
+      "src": "url(\"../webfonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"../webfonts/fa-solid-900.woff\") format(\"woff\"), url(\"../webfonts/fa-solid-900.ttf\") format(\"truetype\")",
+      "weight": "900",
+      "style": "normal"
+    },
+    {
+      "family": "\"Happy Icons\"",
+      "src": "url(\"happy-icons.woff2\") format(\"woff2\"), url(\"happy-icons.woff\") format(\"woff\")",
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "family": "\"Happy Icons\"",
+      "src": "url(\"happy-icons.woff2\") format(\"woff2\"), url(\"happy-icons.woff\") format(\"woff\")",
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "family": "\"Huge Icons\"",
+      "src": "url(\"huge-icons.woff2\") format(\"woff2\"), url(\"huge-icons.woff\") format(\"woff\")",
+      "weight": "normal",
+      "style": "normal"
+    },
+    {
+      "family": "\"Huge Icons\"",
+      "src": "url(\"huge-icons.woff2\") format(\"woff2\"), url(\"huge-icons.woff\") format(\"woff\")",
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "fontLinks": [
+    "https://fonts.googleapis.com/css?family=Playfair:600%2C&display=fallback&ver=4.11.18",
+    "https://dreamchasersac.com/wp-content/plugins/happy-elementor-addons/assets/fonts/style.min.css?ver=3.20.4",
+    "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+    "https://fonts.googleapis.com/css?family=Playfair:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+    "https://fonts.googleapis.com/css?family=Inter:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+    "https://fonts.googleapis.com/css?family=Playfair+Display:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+    "https://dreamchasersac.com/wp-content/plugins/happy-elementor-addons/assets/fonts/style.min.css?ver=3.20.4",
+    "https://dreamchasersac.com/wp-content/plugins/happy-elementor-addons/assets/fonts/style.min.css?ver=3.20.4",
+    "https://dreamchasersac.com/wp-content/plugins/happy-elementor-addons/assets/fonts/huge-icons/huge-icons.min.css?ver=3.20.4",
+    "https://dreamchasersac.com/wp-content/plugins/happy-elementor-addons/assets/fonts/huge-icons/huge-icons.min.css?ver=3.20.4"
+  ],
+  "rootVars": {
+    "--wp--preset--font-size--large": "36px",
+    "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+    "--tutor-color-primary-hover": "#e16702",
+    "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+    "--tutor-color-muted": "#757c8e",
+    "--wp--preset--color--vivid-purple": "#9b51e0",
+    "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+    "--tutor-color-hints": "#767c8e",
+    "--e-global-color-astglobalcolor4": "#F0F5FA",
+    "--wp--preset--color--ast-global-color-4": "#F0F5FA",
+    "--ast-comment-inputs-background": "#FFF",
+    "--e-global-color-astglobalcolor6": "#D1D5DB",
+    "--wp--preset--color--ast-global-color-5": "#FFFFFF",
+    "--ast-bg-style-guide": "#F0F5FA",
+    "--ast-title-layout-bg": "#eeeeee",
+    "--ast-global-color-secondary": "#F0F5FA",
+    "--e-global-color-astglobalcolor8": "#111111",
+    "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+    "--tutor-text-size": "16px",
+    "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+    "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+    "--wp--preset--color--ast-global-color-7": "#111111",
+    "--tutor-body-color": "#212327",
+    "--wp--preset--spacing--40": "1rem",
+    "--tutor-color-warning-rgb": "237,151,0",
+    "--ast-code-block-background": "#ECEFF3",
+    "--ast-global-color-6": "#D1D5DB",
+    "--tutor-color-danger": "#f44337",
+    "--ast-widget-bg-color": "#fafafa",
+    "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+    "--page-title-display": "none",
+    "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+    "--swiper-theme-color": "#007aff",
+    "--wp--preset--color--ast-global-color-1": "#e16702",
+    "--e-global-color-astglobalcolor3": "#334155",
+    "--wp--custom--ast-content-width-size": "1300px",
+    "--ast-global-color-7": "#111111",
+    "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+    "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+    "--wp--preset--spacing--30": "0.67rem",
+    "--wp--preset--spacing--50": "1.5rem",
+    "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+    "--tutor-color-gray-10": "#eff1f6",
+    "--tutor-color-success-rgb": "36,161,72",
+    "--wp--style--global--wide-size": "calc(1300px + 3em + 3em)",
+    "--wp--style--block-gap": "24px",
+    "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+    "--ast-global-color-alternate-background": "#111111",
+    "--wp--custom--ast-wide-width-size": "calc(1300px + 3em + 3em)",
+    "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+    "--tutor-color-gray-rgb": "209, 213, 219",
+    "--wp--preset--color--vivid-red": "#cf2e2e",
+    "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+    "--wps_sfw_box-primary": "rgb(46, 103, 173)",
+    "--wp--preset--aspect-ratio--square": "1",
+    "--ast-global-dark-bg-style": "#fff",
+    "--ast-container-default-slg-padding": "2em",
+    "--wp--preset--spacing--80": "5.06rem",
+    "--ast-shadow-style-guide": "0px 0px 4px 0 #00000057",
+    "--wp--preset--color--ast-global-color-6": "#D1D5DB",
+    "--wp--preset--font-size--medium": "20px",
+    "--wp--preset--color--black": "#000000",
+    "--wp--preset--color--ast-global-color-2": "#1e293b",
+    "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+    "--ast-global-color-3": "#334155",
+    "--wp--custom--ast-container-width": "1300px",
+    "--e-global-color-astglobalcolor7": "#111111",
+    "--tutor-color-secondary": "#41454f",
+    "--ast-gallery-block-color": "#000",
+    "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+    "--tutor-border-color": "#cdcfd5",
+    "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+    "--ast-container-default-xs-padding": "2.4em",
+    "--wp--custom--ast-default-block-left-padding": "3em",
+    "--tutor-color-success": "#24a148",
+    "--wp--preset--aspect-ratio--16-9": "16/9",
+    "--ast-global-color-subtle-background": "#D1D5DB",
+    "--wp--preset--color--pale-pink": "#f78da7",
+    "--ast-normal-container-width": "1300px",
+    "--ast-narrow-container-width": "750px",
+    "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+    "--wp--preset--color--ast-global-color-0": "#000000",
+    "--ast-container-default-xlg-padding": "2.5em",
+    "--wp--preset--spacing--60": "2.25rem",
+    "--tutor-color-primary": "#cb6e3a",
+    "--wp--preset--color--vivid-green-cyan": "#00d084",
+    "--ast-global-color-5": "#FFFFFF",
+    "--wp--preset--color--ast-global-color-3": "#334155",
+    "--wp--style--global--content-size": "1300px",
+    "--ast-global-dark-lfs": "#fbfbfb",
+    "--tutor-body-color-rgb": "33, 35, 39",
+    "--ast-global-color-8": "#111111",
+    "--wp--preset--aspect-ratio--3-2": "3/2",
+    "--wp--preset--aspect-ratio--2-3": "2/3",
+    "--wp--preset--font-size--x-large": "42px",
+    "--ast-global-color-2": "#1e293b",
+    "--tutor-color-gray": "#d1d5db",
+    "--ast-global-color-4": "#F0F5FA",
+    "--tutor-color-warning": "#ed9700",
+    "--tutor-color-primary-rgb": "203, 110, 58",
+    "--ast-container-default-lg-padding": "2.5em",
+    "--ast-global-color-primary": "#FFFFFF",
+    "--wp--custom--ast-default-block-top-padding": "3em",
+    "--e-global-color-astglobalcolor2": "#1e293b",
+    "--ast-blog-meta-weight": "600",
+    "--wp--preset--color--ast-global-color-8": "#111111",
+    "--wp--preset--aspect-ratio--4-3": "4/3",
+    "--wp--preset--font-size--small": "13px",
+    "--ast-wc-container-head-bg-color": "#fbfbfb",
+    "--tutor-color-danger-rgb": "244,67,55",
+    "--wp--preset--spacing--70": "3.38rem",
+    "--direction-multiplier": "1",
+    "--swiper-navigation-size": "44px",
+    "--ast-container-default-sm-padding": "2.5em",
+    "--ast-container-default-xxs-padding": "1.8em",
+    "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+    "--tutor-color-white": "#fff",
+    "--tutor-color-primary-hover-rgb": "225, 103, 2",
+    "--wp--preset--aspect-ratio--9-16": "9/16",
+    "--ast-blog-title-font-weight": "600",
+    "--ast-global-color-0": "#000000",
+    "--wp--preset--color--light-green-cyan": "#7bdcb5",
+    "--ast-container-default-md-padding": "2.5em",
+    "--tutor-color-subdued": "#5b616f",
+    "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+    "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+    "--wp--preset--color--white": "#ffffff",
+    "--wp--custom--ast-default-block-right-padding": "3em",
+    "--wp--preset--aspect-ratio--3-4": "3/4",
+    "--srfm-color-input-label": "#1e293b",
+    "--tutor-border-color-rgb": "205, 207, 213",
+    "--ast-lifter-hover-bg": "#e6e6e6",
+    "--ast-search-border-color": "#e7e7e7",
+    "--ast-global-color-1": "#e16702",
+    "--wp--custom--ast-default-block-bottom-padding": "3em",
+    "--e-global-color-astglobalcolor1": "#e16702",
+    "--wp--preset--spacing--20": "0.44rem",
+    "--ast-border-color": "#D1D5DB",
+    "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+    "--e-global-color-astglobalcolor5": "#FFFFFF",
+    "--e-global-color-astglobalcolor0": "#000000",
+    "--ast-post-nav-space": "0"
+  },
+  "headings": [
+    {
+      "tag": "H2",
+      "text": "Step Into Your Purpose.\nUnearth the treasure you carry inside.",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "400",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "DESTINY IS CALLING!",
+      "css": {
+        "fontFamily": "Tahoma, sans-serif",
+        "fontSize": "50px",
+        "fontWeight": "800",
+        "lineHeight": "65px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "What is the TREASURE Program?",
+      "css": {
+        "fontFamily": "Playfair, serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(30, 41, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px 0px 21px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "What you will get inside the TREASURE Program?",
+      "css": {
+        "fontFamily": "Playfair, serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(30, 41, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px 0px 21px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H3",
+      "text": "10 weekly live Treasure Sessions",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H3",
+      "text": "Acces to online Success path",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H3",
+      "text": "Live access to recordings",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H3",
+      "text": "Blueprint to success: personal TREASURE map",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H3",
+      "text": "BONUS 1: Copy to DREAM-Chasers Book",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H3",
+      "text": "BONUS 2: Ticket(s) to live event",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H3",
+      "text": "BONUS 3: Personal Assesment",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H3",
+      "text": "BONUS 4: Two individual Unleashing your hidden Potential coaching sessions",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28.6px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(203, 110, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "JOIN THE TREASURE PROGRAM",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "50px",
+        "fontWeight": "800",
+        "lineHeight": "65px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "TODAY",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "50px",
+        "fontWeight": "800",
+        "lineHeight": "65px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "$3921.00 USD",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "$997.00 USD with promo code",
+      "css": {
+        "fontFamily": "Playfair, serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(30, 41, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px 0px 21px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "$997.00 USD Full Payment",
+      "css": {
+        "fontFamily": "Playfair, serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(30, 41, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px 0px 21px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "$350.00 USD 3 Installments",
+      "css": {
+        "fontFamily": "Playfair, serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(30, 41, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px 0px 21px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "$275.00 USD 4 Installments",
+      "css": {
+        "fontFamily": "Playfair, serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(30, 41, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px 0px 21px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "tag": "H2",
+      "text": "Program Details & FLYER",
+      "css": {
+        "fontFamily": "Playfair, serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(30, 41, 59)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px 0px 21px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "BUTTON",
+      "text": "Customize",
+      "href": null,
+      "cls": "cky-btn cky-btn-customize",
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(24, 99, 220)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "8px",
+        "margin": "0px 8px 0px 0px",
+        "maxWidth": "100%",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "2px"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Reject All",
+      "href": null,
+      "cls": "cky-btn cky-btn-reject",
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(24, 99, 220)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "8px",
+        "margin": "0px 8px 0px 0px",
+        "maxWidth": "100%",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "2px"
+      }
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Accept All",
+      "href": null,
+      "cls": "cky-btn cky-btn-accept",
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(24, 99, 220)",
+        "padding": "8px",
+        "margin": "0px",
+        "maxWidth": "100%",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "2px"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "SECURE YOUR SPOT NOW",
+      "href": "https://dreamchasersac.com/start-your-journey/#join-treasure-program",
+      "cls": "elementor-button elementor-button-link elementor-size-sm",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "500",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(203, 110, 58)",
+        "padding": "20px 40px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "5px"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "PROMO CODE: UYG2",
+      "href": null,
+      "cls": "elementor-button elementor-size-sm",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(203, 110, 58)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "5px"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Join TREASRUE Program",
+      "href": "https://dreamchasersac.com/Kasse/?add-to-cart=2388",
+      "cls": "elementor-button elementor-button-link elementor-size-sm",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "500",
+        "lineHeight": "25px",
+        "letterSpacing": "2.5px",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "padding": "20px 40px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "inline-flex",
+        "gap": "normal",
+        "borderRadius": "5px"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Choose Your Treasure Program Payment Plan",
+      "href": null,
+      "cls": "elementor-button elementor-size-sm",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "lineHeight": "20px",
+        "letterSpacing": "2.5px",
+        "textTransform": "none",
+        "color": "rgb(225, 103, 2)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "padding": "20px 40px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "inline-flex",
+        "gap": "normal",
+        "borderRadius": "5px"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "Pay in Full",
+      "href": "https://dreamchasersac.com/Kasse/?add-to-cart=2388",
+      "cls": "elementor-button elementor-button-link elementor-size-sm",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(203, 110, 58)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "5px"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "3 × $350",
+      "href": "https://dreamchasersac.com/Kasse/?add-to-cart=3117",
+      "cls": "elementor-button elementor-button-link elementor-size-sm",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(203, 110, 58)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "5px"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "4 × $275",
+      "href": "https://dreamchasersac.com/Kasse/?add-to-cart=3119",
+      "cls": "elementor-button elementor-button-link elementor-size-sm",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(203, 110, 58)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "5px"
+      }
+    },
+    {
+      "tag": "A",
+      "text": "DOWNLOAD FLYER",
+      "href": "https://dreamchasersac.com/wp-content/uploads/2026/01/Special-Offer-152-x-214-mm-2.pdf",
+      "cls": "elementor-button elementor-button-link elementor-size-sm",
+      "css": {
+        "fontFamily": "Inter, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "500",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(203, 110, 58)",
+        "padding": "20px 40px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "gap": "normal",
+        "borderRadius": "5px"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "i": 0,
+      "tag": "SECTION",
+      "cls": "elementor-section elementor-top-section elementor-element elementor-element-48c12c4 elementor-section-height-full elemen",
+      "id": null,
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 900
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "30px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "block",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 1,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-a60a416 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+      "id": null,
+      "text": "Step Into Your Purpose. Unearth the treasure you carry inside. DESTINY IS CALLING! MAKE 2026 YOUR YEAR with the DREM CHASERS TREASURE PROGRAM SECURE YOUR SPOT",
+      "rect": {
+        "x": 0,
+        "y": 900,
+        "w": 1440,
+        "h": 600
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "100%",
+        "display": "flex",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 2,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-4a5cb37 e-con-full e-flex e-con e-child",
+      "id": null,
+      "text": "Step Into Your Purpose. Unearth the treasure you carry inside. DESTINY IS CALLING! MAKE 2026 YOUR YEAR with the DREM CHASERS TREASURE PROGRAM SECURE YOUR SPOT",
+      "rect": {
+        "x": 150,
+        "y": 970,
+        "w": 684,
+        "h": 530
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gap": "15px 0px",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 3,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-7e26b32 e-con-full e-flex e-con e-child",
+      "id": null,
+      "text": "",
+      "rect": {
+        "x": 834,
+        "y": 970,
+        "w": 456,
+        "h": 530
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gap": "20px",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 4,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-3254059 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+      "id": null,
+      "text": "What is the TREASURE Program? A compass that shows you the truth about being successful A blueprint that shows you how to navigate the journey of destiny and ",
+      "rect": {
+        "x": 0,
+        "y": 1500,
+        "w": 1440,
+        "h": 523
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px 80px",
+        "margin": "0px",
+        "maxWidth": "100%",
+        "display": "flex",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 5,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-1c35fdc e-grid e-con-full e-con e-child",
+      "id": null,
+      "text": "A compass that shows you the truth about being successful A blueprint that shows you how to navigate the journey of destiny and fulfill your ultimate calling ",
+      "rect": {
+        "x": 150,
+        "y": 1706,
+        "w": 1140,
+        "h": 237
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "grid",
+        "gap": "20px",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 6,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-e53355c e-flex e-con-boxed e-con e-parent e-lazyloaded",
+      "id": null,
+      "text": "What you will get inside the TREASURE Program? 10 weekly live Treasure Sessions Small Groups, Interactinve, Specific Action plans, Q&A Acces to online Success",
+      "rect": {
+        "x": 0,
+        "y": 2023,
+        "w": 1440,
+        "h": 1317
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgb(90, 90, 90)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "100%",
+        "display": "flex",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 7,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-16314bb e-grid e-con-full e-con e-child",
+      "id": null,
+      "text": "10 weekly live Treasure Sessions Small Groups, Interactinve, Specific Action plans, Q&A Acces to online Success path Life Long Access, Practical Action Tips ",
+      "rect": {
+        "x": 240,
+        "y": 2219,
+        "w": 960,
+        "h": 551
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "grid",
+        "gap": "20px",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 8,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-2f2b9c1 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+      "id": "join-treasure-program",
+      "text": "SPECIAL LAUNCH OFFER JOIN THE TREASURE PROGRAM TODAY get 10 live weekly sessions, full access to success tools and recordings, a personal success roadmap, exc",
+      "rect": {
+        "x": 0,
+        "y": 3340,
+        "w": 1440,
+        "h": 686
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "100%",
+        "display": "flex",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 9,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-220fef1 e-grid e-con-full elementor-hidden-desktop elementor-hidden-tablet elementor",
+      "id": null,
+      "text": "REAL VALUE $3921.00 USD Full program value including coaching, tools, and community. ",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "none",
+        "gap": "20px",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 10,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-d68282d e-con-full e-flex e-con e-child",
+      "id": null,
+      "text": "REAL VALUE $3921.00 USD Full program value including coaching, tools, and community.",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0.29)",
+        "padding": "15px 0px 0px 30px",
+        "margin": "0px 10px 0px 0px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gap": "20px",
+        "borderRadius": "10px"
+      }
+    },
+    {
+      "i": 11,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-3ac8351 e-con-full e-flex e-con e-child",
+      "id": null,
+      "text": "LMITED-TIME OFFER $997.00 USD with promo code PROMO CODE: UYG2 ",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "padding": "15px 0px 0px 30px",
+        "margin": "0px 0px 0px 10px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gap": "20px",
+        "borderRadius": "10px"
+      }
+    },
+    {
+      "i": 12,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-9b1b037 e-grid e-con-full e-con e-child",
+      "id": null,
+      "text": "LMITED-TIME OFFER $997.00 USD Full Payment Pay in Full Expires February 7th, 12:00 am LMITED-TIME OFFER $350.00 USD 3 Installments 3 × $350 Expires Februar",
+      "rect": {
+        "x": 150,
+        "y": 3763,
+        "w": 1140,
+        "h": 223
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "padding": "10px",
+        "margin": "0px",
+        "maxWidth": "none",
+        "display": "grid",
+        "gap": "20px",
+        "borderRadius": "0px"
+      }
+    },
+    {
+      "i": 13,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-de6552f e-con-full e-flex e-con e-child",
+      "id": null,
+      "text": "LMITED-TIME OFFER $997.00 USD Full Payment Pay in Full Expires February 7th, 12:00 am",
+      "rect": {
+        "x": 170,
+        "y": 3773,
+        "w": 360,
+        "h": 203
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "padding": "15px 0px 0px 30px",
+        "margin": "0px 0px 0px 10px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gap": "20px",
+        "borderRadius": "10px"
+      }
+    },
+    {
+      "i": 14,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-64505f6 e-con-full e-flex e-con e-child",
+      "id": null,
+      "text": "LMITED-TIME OFFER $350.00 USD 3 Installments 3 × $350 Expires February 7th, 12:00 am",
+      "rect": {
+        "x": 550,
+        "y": 3773,
+        "w": 360,
+        "h": 203
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "padding": "15px 0px 0px 30px",
+        "margin": "0px 0px 0px 10px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gap": "20px",
+        "borderRadius": "10px"
+      }
+    },
+    {
+      "i": 15,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-9e07773 e-con-full e-flex e-con e-child",
+      "id": null,
+      "text": "LMITED-TIME OFFER $275.00 USD 4 Installments 4 × $275 Expires February 7th, 12:00 am",
+      "rect": {
+        "x": 930,
+        "y": 3773,
+        "w": 360,
+        "h": 203
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "padding": "15px 0px 0px 30px",
+        "margin": "0px 0px 0px 10px",
+        "maxWidth": "none",
+        "display": "flex",
+        "gap": "20px",
+        "borderRadius": "10px"
+      }
+    },
+    {
+      "i": 16,
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-663e116 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+      "id": null,
+      "text": "Program Details & FLYER DOWNLOAD FLYER",
+      "rect": {
+        "x": 0,
+        "y": 4026,
+        "w": 1440,
+        "h": 811
+      },
+      "css": {
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(51, 65, 85)",
+        "backgroundColor": "rgb(90, 90, 90)",
+        "padding": "0px",
+        "margin": "0px",
+        "maxWidth": "100%",
+        "display": "flex",
+        "gap": "normal",
+        "borderRadius": "0px"
+      }
+    }
+  ],
+  "imgs": [
+    {
+      "src": "https://dream-chasers.de/wp-content/plugins/cookie-law-info/lite/frontend/images/revisit.svg",
+      "srcset": null,
+      "alt": "Revisit consent button",
+      "w": 0,
+      "h": 0,
+      "cw": 0,
+      "ch": 0,
+      "loading": "auto",
+      "cls": "",
+      "parentCls": "cky-btn-revisit"
+    },
+    {
+      "src": "https://dream-chasers.de/wp-content/plugins/cookie-law-info/lite/frontend/images/close.svg",
+      "srcset": null,
+      "alt": "Close",
+      "w": 0,
+      "h": 0,
+      "cw": 55,
+      "ch": 16,
+      "loading": "auto",
+      "cls": "",
+      "parentCls": "cky-btn-close"
+    },
+    {
+      "src": "https://dreamchasersac.com/wp-content/uploads/2024/07/Masterclass-Online-Course-Laptop-Instagram-Post-4-1024x1024.png",
+      "srcset": "https://dreamchasersac.com/wp-content/uploads/2024/07/Masterclass-Online-Course-Laptop-Instagram-Post-4-1024x1024.png 1024w, https://dreamchasersac.com/wp-content/uploads/2024/07/Masterclass-Online-Course-Laptop-Instagram-Post-4-300x300.png 300w, https://dreamchasersac.com/wp-content/uploads/2024/07/Masterclass-Online-Course-Laptop-Instagram-Post-4-100x100.png 100w, https://dreamchasersac.com/wp-content/uploads/2024/07/Masterclass-Online-Course-Laptop-Instagram-Post-4-600x600.png 600w, https://dreamchasersac.com/wp-content/uploads/2024/07/Masterclass-Online-Course-Laptop-Instagram-Post-4-150x150.png 150w, https://dreamchasersac.com/wp-content/uploads/2024/07/Masterclass-Online-Course-Laptop-Instagram-Post-4-768x768.png 768w, https://dreamchasersac.com/wp-content/uploads/2024/07/Masterclass-Online-Course-Laptop-Instagram-Post-4.png 1080w",
+      "alt": "",
+      "w": 1024,
+      "h": 1024,
+      "cw": 436,
+      "ch": 436,
+      "loading": "auto",
+      "cls": "attachment-large size-large wp-image-108",
+      "parentCls": "elementor-widget-container"
+    },
+    {
+      "src": "https://dreamchasersac.com/wp-content/uploads/2026/01/Dream-Chasers-Model_Blueprint-1.jpg",
+      "srcset": "https://dreamchasersac.com/wp-content/uploads/2026/01/Dream-Chasers-Model_Blueprint-1.jpg 720w, https://dreamchasersac.com/wp-content/uploads/2026/01/Dream-Chasers-Model_Blueprint-1-300x169.jpg 300w, https://dreamchasersac.com/wp-content/uploads/2026/01/Dream-Chasers-Model_Blueprint-1-600x338.jpg 600w",
+      "alt": "",
+      "w": 720,
+      "h": 405,
+      "cw": 960,
+      "ch": 500,
+      "loading": "auto",
+      "cls": "attachment-full size-full wp-image-2842",
+      "parentCls": "elementor-widget-container"
+    },
+    {
+      "src": "https://dreamchasersac.com/wp-content/uploads/2026/01/flyer-image.jpg",
+      "srcset": "https://dreamchasersac.com/wp-content/uploads/2026/01/flyer-image.jpg 427w, https://dreamchasersac.com/wp-content/uploads/2026/01/flyer-image-243x300.jpg 243w",
+      "alt": "",
+      "w": 427,
+      "h": 527,
+      "cw": 427,
+      "ch": 527,
+      "loading": "auto",
+      "cls": "attachment-medium_large size-medium_large wp-image-2355",
+      "parentCls": "elementor-widget-container"
+    }
+  ],
+  "bgImgs": [
+    {
+      "el": "DIV.elementor-background-slideshow__slide__i",
+      "src": "https://dreamchasersac.com/wp-content/uploads/2026/01/Uta-Schmidt.png"
+    },
+    {
+      "el": "DIV.elementor-background-slideshow__slide__i",
+      "src": "https://dreamchasersac.com/wp-content/uploads/2025/12/imageedit_26_6886018364.png"
+    },
+    {
+      "el": "DIV.elementor-background-slideshow__slide__i",
+      "src": "https://dreamchasersac.com/wp-content/uploads/2026/01/Uta-Schmidt.png"
+    },
+    {
+      "el": "DIV.elementor-background-slideshow__slide__i",
+      "src": "https://dreamchasersac.com/wp-content/uploads/2025/12/imageedit_26_6886018364.png"
+    },
+    {
+      "el": "DIV.elementor-background-slideshow__slide__i",
+      "src": "https://dreamchasersac.com/wp-content/uploads/2026/01/Uta-Schmidt.png"
+    },
+    {
+      "el": "DIV.elementor-background-slideshow__slide__i",
+      "src": "https://dreamchasersac.com/wp-content/uploads/2025/12/imageedit_26_6886018364.png"
+    },
+    {
+      "el": "DIV.elementor-element elementor-element-3254",
+      "src": "https://dreamchasersac.com/wp-content/uploads/2025/12/compass-sample-landing.png"
+    }
+  ],
+  "videos": [],
+  "navLinks": [],
+  "footerLinks": []
+}
