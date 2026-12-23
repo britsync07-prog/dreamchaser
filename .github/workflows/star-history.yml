@@ -1,8 +1,6 @@
 name: Star history chart
 
 on:
-  schedule:
-    - cron: "23 7 * * *"
   push:
     branches:
       - master
